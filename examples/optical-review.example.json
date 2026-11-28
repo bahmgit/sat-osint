@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "tile": 55,
+      "product_id": "example-s2-product-uuid",
+      "acquired_at": "2026-10-16T07:00:00Z",
+      "status": "reviewed",
+      "water_km2": 120.5,
+      "observed_water_km2": 118.0,
+      "scl_clear_water_km2": 114.2,
+      "notes": "Synthetic example matching review.py coverage schema."
+    }
+  ]
+}

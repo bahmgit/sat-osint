@@ -1,0 +1,151 @@
+[
+  {
+    "id": "yanbu-north",
+    "name": "Yanbu North crude berths and adjacent product context",
+    "bbox": [
+      38.205,
+      23.925,
+      38.245,
+      23.955
+    ],
+    "crs": "EPSG:32637",
+    "source": "https://www.aramco.com/-/media/downloads/working-with-us/ports-and-terminals-july-2025/full-book.pdf",
+    "regions": [
+      {
+        "id": "YN-crude",
+        "bbox": [
+          38.21,
+          23.93,
+          38.24,
+          23.95
+        ],
+        "scope": "Count hulls alongside the outer four-berth crude jetty only; exclude inner product jetty and shore quays."
+      }
+    ]
+  },
+  {
+    "id": "yanbu-south",
+    "name": "Yanbu South / Al Muajjiz crude terminal",
+    "bbox": [
+      38.385,
+      23.79,
+      38.43,
+      23.83
+    ],
+    "crs": "EPSG:32637",
+    "source": "https://www.aramco.com/-/media/downloads/working-with-us/ports-and-terminals-july-2025/full-book.pdf",
+    "regions": [
+      {
+        "id": "YS-crude",
+        "bbox": [
+          38.395,
+          23.797,
+          38.418,
+          23.815
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kharg-east",
+    "name": "Kharg East main loading jetty",
+    "bbox": [
+      50.325,
+      29.215,
+      50.355,
+      29.25
+    ],
+    "crs": "EPSG:32639",
+    "source": "https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub172bk.pdf",
+    "regions": [
+      {
+        "id": "KE-jetty",
+        "bbox": [
+          50.33,
+          29.22,
+          50.35,
+          29.242
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kharg-west",
+    "name": "Kharg West / Azarpad loading terminal",
+    "bbox": [
+      50.27,
+      29.21,
+      50.305,
+      29.24
+    ],
+    "crs": "EPSG:32639",
+    "source": "https://www.justice.gov/nsd/media/1328141/dl",
+    "regions": [
+      {
+        "id": "KW-jetty",
+        "bbox": [
+          50.28,
+          29.218,
+          50.295,
+          29.233
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ras-tanura",
+    "name": "Ras Tanura North Pier and Sea Islands",
+    "bbox": [
+      50.155,
+      26.625,
+      50.205,
+      26.695
+    ],
+    "crs": "EPSG:32639",
+    "source": "https://www.aramco.com/-/media/downloads/working-with-us/ports-and-terminals-july-2025/full-book.pdf",
+    "regions": [
+      {
+        "id": "RT-pier",
+        "bbox": [
+          50.163,
+          26.646,
+          50.173,
+          26.657
+        ]
+      },
+      {
+        "id": "RT-islands",
+        "bbox": [
+          50.178,
+          26.658,
+          50.189,
+          26.691
+        ]
+      }
+    ]
+  },
+  {
+    "id": "juaymah",
+    "name": "Juaymah crude SPM field; LPG pier excluded from crude counts",
+    "bbox": [
+      50.005,
+      26.9,
+      50.12,
+      27.01
+    ],
+    "crs": "EPSG:32639",
+    "source": "https://www.aramco.com/-/media/downloads/working-with-us/ports-and-terminals-july-2025/full-book.pdf",
+    "regions": [
+      {
+        "id": "JU-SPM",
+        "bbox": [
+          50.025,
+          26.915,
+          50.115,
+          27.005
+        ],
+        "scope": "Six crude SPMs; exclude service platforms and vessels underway. Establish mooring association before a complete count."
+      }
+    ]
+  }
+]

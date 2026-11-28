@@ -1,0 +1,26 @@
+{
+  "portwatch": {
+    "homepage": "https://portwatch.imf.org/",
+    "endpoint": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
+    "item_id": "3da2b9ca97684916b75c4013f95d18ab",
+    "authentication": "none",
+    "purpose": "Daily aggregate civilian shipping baseline",
+    "caveat": "AIS-derived counts; publication can lag and historical values can be revised. Counts are not oil volume."
+  },
+  "ukmto": {
+    "homepage": "https://www.ukmto.org/",
+    "endpoint": "https://www.ukmto.org/",
+    "authentication": "none",
+    "purpose": "Manual review of published maritime safety reports",
+    "caveat": "No supported API verified. Homepage retrieval works with an explicit application User-Agent. Preserve report revisions; reports are not independently confirmed observations."
+  },
+  "gfw": {
+    "homepage": "https://globalfishingwatch.org/",
+    "endpoint": "https://gateway.api.globalfishingwatch.org/v3/datasets/public-eez-areas/context-layers",
+    "authentication": "GFW_API_TOKEN",
+    "signup": "https://globalfishingwatch.org/our-apis/tokens",
+    "documentation": "https://api-doc.globalfishingwatch.org/our-apis/documentation/",
+    "purpose": "Historical aggregate AIS presence cross-checks",
+    "caveat": "Non-commercial API terms apply. Regional refresh fetches aggregate all-vessel AIS presence via the 4wings report API; gfw.py provides bounded site presence and IMO identity lookups. No tanker filter or image-identity matching. GFW SAR detections reuse Sentinel-1."
+  }
+}
